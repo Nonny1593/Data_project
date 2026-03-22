@@ -1,0 +1,11 @@
+[
+  "num_reactions",
+  "num_comments",
+  "num_shares",
+  "num_likes",
+  "num_loves",
+  "num_wows",
+  "num_hahas",
+  "num_sads",
+  "num_angrys"
+]

@@ -1,0 +1,22 @@
+{
+  "model_type": "RandomForestClassifier (Facebook Live)",
+  "accuracy": 0.95,
+  "n_features": 9,
+  "feature_names": [
+    "num_reactions",
+    "num_comments",
+    "num_shares",
+    "num_likes",
+    "num_loves",
+    "num_wows",
+    "num_hahas",
+    "num_sads",
+    "num_angrys"
+  ],
+  "target_names": [
+    "Non-Video (0)",
+    "Video (1)"
+  ],
+  "training_samples": 7050,
+  "test_samples": 1763
+}
